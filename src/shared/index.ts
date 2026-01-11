@@ -1,0 +1,1 @@
+export {useDevice} from './hooks/useDevice/useDevice';
